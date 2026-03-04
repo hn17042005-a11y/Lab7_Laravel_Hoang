@@ -1,11 +1,14 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Liên hệ</title>
-</head>
-<body>
-    <h1>Thông tin liên hệ</h1>
-    <p>Đây là trang liên hệ được tạo từ Laravel View!</p>
-    <p>Email: sinhvien@fpt.edu.vn</p>
-</body>
-</html>
+@extends('layouts.master')
+
+@section('title', 'Liên hệ')
+
+@section('content')
+    <h1>Liên hệ với chúng tôi</h1>
+    <form>
+        <div class="mb-3">
+            <label>Email của bạn</label>
+            <input type="email" class="form-control" placeholder="name@example.com">
+        </div>
+        <button type="submit" class="btn btn-success">Gửi đi</button>
+    </form>
+@endsection
